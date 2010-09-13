@@ -3,7 +3,7 @@ The "Logos Hope" is Operation Mobilisation's newest and biggest ship.  A "new pi
 Currently, only MacOS X and Windows is supported, but adding Linux support should be trivial.
 
 Binary versions may be downloaded from the following locations:
-["Mac Disk Image":http://www.danns.co.uk/webfm_send/54] |
+["Mac Disk Image":http://www.danns.co.uk/webfm_send/54]
 ["Windows Installer":http://www.danns.co.uk/webfm_send/53]
 
 !http://www.danns.co.uk/webfm_send/51!
