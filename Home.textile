@@ -16,11 +16,11 @@ Pre-built (ready-to-use) versions may be downloaded using these links:
 
 NOTE: To get pretty update notifications in MacOS X, you need to have "Growl":http://growl.info/ installed.
 
-!http://www.danns.co.uk/webfm_send/51!
-!http://www.danns.co.uk/webfm_send/55!
+!http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/tray-mac.png!
+!http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/notification-mac.png!
 
-!http://www.danns.co.uk/webfm_send/52!
-!http://www.danns.co.uk/webfm_send/56!
+!http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/tray-win.png!
+!http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/notification-win.png!
 
 *Technical Details*
 
