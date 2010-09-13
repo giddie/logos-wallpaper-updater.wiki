@@ -7,6 +7,7 @@ h2. Download
 An installable package may be downloaded using one of these links:
 * "Windows XP":http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/logos-wallpaper-setup-1.2.exe (Probably works with Vista too, but not tested.)
 * "MacOS X":http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/logos-wallpaper-updater-1.2.dmg
+* Linux and other UNIX-like systems are semi-supported, in that wallpaper is downloaded, but there is currently no support for setting the background.  You'll have to organise your own way of setting the wallpaper once it's downloaded.  You'll also have to build the tool yourself, but if you're confident with CMake you'll be fine :)
 
 See [[Version History]] for details of changes between versions.
 
@@ -28,6 +29,6 @@ NOTE: To get pretty update notifications in MacOS X, you need to have "Growl":ht
 
 h2. Technical Details
 
-The utility is written in C++ using "Qt4":http://www.qtsoftware.com and uses the "CMake":http://www.cmake.org build system with "GCC":http://en.wikipedia.org/wiki/GNU_Compiler_Collection on all platforms.  Currently, only MacOS X and Windows is supported, but I have plans to port it to "KDE":http://www.kde.org soon.
+The utility is written in C++ using "Qt4":http://www.qtsoftware.com and uses the "CMake":http://www.cmake.org build system with "GCC":http://en.wikipedia.org/wiki/GNU_Compiler_Collection on all platforms.
 
 This utility also features a notably tidy and helpful CMake file and supporting scripts, including an "NSIS":http://nsis.sourceforge.net/Main_Page Windows installer script and automated creation of MacOS X bundle & disk image.  Very easy to apply to a new project :)
