@@ -7,4 +7,7 @@ Binary versions may be downloaded from the following locations:
 "Windows Installer":http://www.danns.co.uk/webfm_send/53
 
 !http://www.danns.co.uk/webfm_send/51!
+!http://www.danns.co.uk/webfm_send/55!
+
 !http://www.danns.co.uk/webfm_send/52!
+!http://www.danns.co.uk/webfm_send/56!
