@@ -1,0 +1,19 @@
+h2. 1.2
+* Changed website link to point to "http://www.omships.com":http://www.omships.com, as "http://www.logoshope.co.uk":http://www.logoshope.co.uk redirects to a new website that doesn't refer to the monthly wallpaper at all.
+* Basic support for UNIX systems
+* Improvements in efficiency
+
+h2. 1.1.2
+* On MacOS X, the wallpaper is set on every screen, if there is more than one
+* Improving Windows update process
+* Build system improvements
+
+h2. 1.1.1
+* Fixed bug that caused the wallpaper to be downloaded to the wrong directory
+
+h2. 1.1
+* Added "Help" dialog to deal with common problems
+* More helpful error messages
+
+h2. 1.0
+* Initial Release
