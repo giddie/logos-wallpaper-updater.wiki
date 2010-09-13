@@ -10,7 +10,7 @@ Pre-built (ready-to-use) versions may be downloaded from the following locations
 * Automatically determines whether you need the Widescreen or Standard wallpaper sizes.
 * Notifies you when the wallpaper has been updated, in case you were unable to see the desktop when it was changed.
 * Features a link to the Logos Hope website, so that you can easily keep up-to-date with recent events.
-* Notifies you when there is a new version of the application available, in case changes are made to the Logos hope website that require changes to the application.
+* Notifies you when there is a new version of the application available, in case changes are made to the Logos Hope website that require changes to the application.
 
 NOTE: To get pretty update notifications in MacOS X, you need to have "Growl":http://growl.info/ installed.
 
