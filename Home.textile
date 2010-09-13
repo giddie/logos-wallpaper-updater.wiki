@@ -1,10 +1,16 @@
 The "Logos Hope" is "Operation Mobilisation's":http://www.om.org/ newest and biggest ship.  A "new picture":http://www.logoshope.com/index.php?option=com_content&task=view&id=301&Itemid=314 is made available every month on the "Logos Hope Website":http://www.logoshope.com.  This project is a little system-tray icon that will keep your wallpaper up-to-date every month, and also provides an easy-access link to the website itself.
 
-The utility is written in C++ using Qt4 and uses the CMake build system.  Currently, only MacOS X and Windows is supported, but adding Linux support should be trivial.
-
-Pre-built versions may be downloaded from the following locations:
+Pre-built (ready-to-use) versions may be downloaded from the following locations:
 "Mac Disk Image":http://www.danns.co.uk/webfm_send/54 |
 "Windows Installer":http://www.danns.co.uk/webfm_send/53
+
+*Features*
+
+* Downloads the latest Logos Hope wallpaper from the website every month.
+* Automatically determines whether you need the Widescreen or Standard wallpaper sizes.
+* Notifies you when the wallpaper has been updated, in case you were unable to see the desktop when it was changed.
+* Features a link to the Logos Hope website, so that you can easily keep up-to-date with recent events.
+* Notifies you when there is a new version of the application available, in case changes are made to the Logos hope website that require changes to the application.
 
 NOTE: To get pretty update notifications in MacOS X, you need to have "Growl":http://growl.info/ installed.
 
@@ -13,3 +19,7 @@ NOTE: To get pretty update notifications in MacOS X, you need to have "Growl":ht
 
 !http://www.danns.co.uk/webfm_send/52!
 !http://www.danns.co.uk/webfm_send/56!
+
+*Technical Details*
+
+The utility is written in C++ using Qt4 and uses the CMake build system.  Currently, only MacOS X and Windows is supported, but adding Linux support should be trivial.
