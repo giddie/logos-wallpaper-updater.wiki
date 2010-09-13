@@ -21,11 +21,8 @@ h2. Features
 
 NOTE: To get pretty update notifications in MacOS X, you need to have "Growl":http://growl.info/ installed.
 
-!http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/tray-mac.png!
-!http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/notification-mac.png!
-
-!http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/tray-win.png!
-!http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/notification-win.png!
+!http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/tray-mac.png! !http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/notification-mac.png!
+!http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/tray-win.png! !http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/notification-win.png!
 
 h2. Technical Details
 
