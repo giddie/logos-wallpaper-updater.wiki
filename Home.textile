@@ -5,8 +5,10 @@ The "Logos Hope" is "OM's":http://www.om.org/ newest and biggest ship.  A "new p
 h2. Download
 
 An installable package may be downloaded using one of these links:
-* "Windows XP":http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/logos-wallpaper-setup.exe (Probably works with Vista too, but not tested.)
-* "MacOS X":http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/logos-wallpaper-updater.dmg
+* "Windows XP":http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/logos-wallpaper-setup-1.2.exe (Probably works with Vista too, but not tested.)
+* "MacOS X":http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/logos-wallpaper-updater-1.2.dmg
+
+See [[Version History]] for details of changes between versions.
 
 h2. Features
 
