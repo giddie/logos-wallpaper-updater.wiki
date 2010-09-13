@@ -3,8 +3,8 @@ The "Logos Hope" is "Operation Mobilisation's":http://www.om.org/ newest and big
 *Download*
 
 Pre-built (ready-to-use) versions may be downloaded using these links:
-* "Mac Disk Image":http://www.danns.co.uk/webfm_send/54
-* "Windows Installer":http://www.danns.co.uk/webfm_send/53
+* "Mac Disk Image":http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/logos-wallpaper-updater.dmg
+* "Windows Installer":http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/logos-wallpaper-setup.exe
 
 *Features*
 
