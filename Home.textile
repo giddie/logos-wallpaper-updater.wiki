@@ -1,4 +1,4 @@
-The "Logos Hope" is "Operation Mobilisation's":http://www.om.org/ newest and biggest ship.  A "new picture":http://www.logoshope.com/index.php?option=com_content&task=view&id=301&Itemid=314 is made available every month on the "Logos Hope Website":http://www.logoshope.com.  This project is a little system-tray icon that will keep your wallpaper up-to-date every month, and also provides an easy-access link to the website itself.
+The "Logos Hope" is "Operation Mobilisation's":http://www.om.org/ newest and biggest ship.  A "new picture":http://www.logoshope.com/index.php?option=com_content&task=view&id=301&Itemid=314 is made available every month on the "Logos Hope Website":http://www.logoshope.com for use as wallpaper.  This project is a little system-tray icon that will keep your wallpaper up-to-date every month, and also provides an easy-access link to the website itself.
 
 Pre-built (ready-to-use) versions may be downloaded from the following locations:
 "Mac Disk Image":http://www.danns.co.uk/webfm_send/54 |
