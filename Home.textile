@@ -1,12 +1,14 @@
+h1. Logos Wallpaper Updater
+
 The "Logos Hope" is "OM's":http://www.om.org/ newest and biggest ship.  A "new picture":http://www.logoshope.com/index.php?option=com_content&task=view&id=301&Itemid=314 is made available every month on the "Logos Hope Website":http://www.logoshope.com for use as wallpaper.  This project is a little system-tray icon that will keep your wallpaper up-to-date every month, and also provides an easy-access link to the website itself.
 
-*Download*
+h2. Download
 
 An installable package may be downloaded using one of these links:
 * "Windows XP":http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/logos-wallpaper-setup.exe (Probably works with Vista too, but not tested.)
 * "MacOS X":http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/logos-wallpaper-updater.dmg
 
-*Features*
+h2. Features
 
 * Downloads the latest Logos Hope wallpaper from the website every month.
 * Automatically determines whether you need the Widescreen or Standard wallpaper sizes.
@@ -22,7 +24,7 @@ NOTE: To get pretty update notifications in MacOS X, you need to have "Growl":ht
 !http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/tray-win.png!
 !http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/notification-win.png!
 
-*Technical Details*
+h2. Technical Details
 
 The utility is written in C++ using "Qt4":http://www.qtsoftware.com and uses the "CMake":http://www.cmake.org build system with "GCC":http://en.wikipedia.org/wiki/GNU_Compiler_Collection on all platforms.  Currently, only MacOS X and Windows is supported, but I have plans to port it to "KDE":http://www.kde.org soon.
 
