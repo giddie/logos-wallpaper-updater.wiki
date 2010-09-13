@@ -7,7 +7,7 @@ h2. Download
 An installable package may be downloaded using one of these links:
 * "Windows XP / Vista":http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/logos-wallpaper-setup-1.2-1.exe (Not tested on Windows 7, but should work)
 * "MacOS X":http://cloud.github.com/downloads/giddie/logos-wallpaper-updater/logos-wallpaper-updater-1.2.dmg
-* Linux and other UNIX-like systems are semi-supported, in that the wallpaper is downloaded, but it will not automatically be set as the desktop background: you'll have to figure out your own way of automatically setting the wallpaper once it's downloaded.  You'll also have to build the tool yourself, but if you're confident with CMake you'll be fine :)
+* Linux and other UNIX-like systems are semi-supported, in that the wallpaper is downloaded, but it will not automatically be set as the desktop background: you'll have to figure out your own way of automatically setting the wallpaper once it's downloaded.  You'll also have to build the tool from the source code yourself, but if you're confident with CMake you'll be fine :)
 
 See [[Version History]] for details of changes between versions.
 
