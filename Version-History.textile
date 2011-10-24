@@ -1,3 +1,6 @@
+h2. 1.3
+* Fixed setting of wallpaper in some versions of Windows Vista and Windows 7.  This seems to have been caused by an issue relating to user permissions in those versions of Windows.
+
 h2. 1.2
 * Changed website link to point to "http://www.omships.com":http://www.omships.com, as "http://www.logoshope.co.uk":http://www.logoshope.co.uk redirects to a new website that doesn't refer to the monthly wallpaper at all.
 * Basic support for UNIX systems
